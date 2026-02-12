@@ -1,11 +1,10 @@
 {
-  "name": "minesweeper-mcp-server",
+  "name": "@iflow-mcp/tonypan2-minesweeper-mcp-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server example",
-  "private": true,
   "type": "module",
   "bin": {
-    "minesweeper-mcp-server": "./build/index.js"
+    "iflow-mcp-tonypan2-minesweeper-mcp-server": "./build/index.js"
   },
   "files": [
     "build"

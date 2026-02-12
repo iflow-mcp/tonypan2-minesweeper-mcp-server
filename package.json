@@ -4,10 +4,11 @@
   "description": "A Model Context Protocol server example",
   "type": "module",
   "bin": {
-    "iflow-mcp-tonypan2-minesweeper-mcp-server": "./build/index.js"
+    "iflow-mcp-tonypan2-minesweeper-mcp-server": "./cli.js"
   },
   "files": [
-    "build"
+    "build",
+    "cli.js"
   ],
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
